@@ -14,3 +14,7 @@
 
 ## 資料來源
 底圖：國土地理院 地球地圖日本｜地形陰影：NASA SRTM｜天氣：Open-Meteo、tenki.jp｜活動資訊：各主辦單位公告（2026 年 11 月查詢）
+
+## 照片來源
+
+景點與店家照片全部來自 [Wikimedia Commons](https://commons.wikimedia.org/)，依各自的自由授權使用（CC BY-SA 4.0 104 張、CC BY-SA 3.0 64 張、CC BY 2.0 25 張、CC0 22 張、CC BY 4.0 15 張、Public domain 8 張、CC BY 3.0 7 張、CC BY-SA 2.0 6 張、CC BY 2.5 4 張、CC BY-SA 3.0 de 2 張、GFDL 1 張）。每張照片下方都標有作者、授權與原始檔連結；標示「示意」的是同類料理或同品牌其他分店的照片。照片以原尺寸縮圖顯示，未經修改。
